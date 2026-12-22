@@ -296,7 +296,7 @@ This tool is designed for cybersecurity professionals conducting authorized log 
 
 ## 📄 License
 
-This is a prototype tool created for professional cybersecurity analysis purposes.
+This is a prototype, released under the [MIT license](LICENSE).
 
 ---
 
